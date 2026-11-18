@@ -4,6 +4,7 @@ import android.content.ContentValues
 import android.database.Cursor
 import android.database.sqlite.SQLiteConstraintException
 import android.database.sqlite.SQLiteDatabase
+import androidx.core.database.sqlite.transaction
 import java.security.MessageDigest
 import java.security.SecureRandom
 import java.util.Base64
@@ -129,26 +130,24 @@ class Accounts(private val db: SQLiteDatabase) {
         }
 
         val (salt, hash) = hashPassword(password)
-        db.beginTransaction()
-        try {
-            if (findByLogin(db, cleanLogin) != null) {
-                throw IllegalArgumentException("Этот логин уже занят.")
-            }
+        return try {
+            db.transaction {
+                if (findByLogin(db, cleanLogin) != null) {
+                    throw IllegalArgumentException("Этот логин уже занят.")
+                }
 
-            val values = ContentValues().apply {
-                put("login", cleanLogin)
-                put("name", cleanName)
-                put("role", Role.VIEWER.name)
-                put(COLUMN_SALT, salt)
-                put(COLUMN_HASH, hash)
+                val values = ContentValues().apply {
+                    put("login", cleanLogin)
+                    put("name", cleanName)
+                    put("role", Role.VIEWER.name)
+                    put(COLUMN_SALT, salt)
+                    put(COLUMN_HASH, hash)
+                }
+                val id = db.insertOrThrow("users", null, values)
+                User(id = id, login = cleanLogin, name = cleanName, role = Role.VIEWER)
             }
-            val id = db.insertOrThrow("users", null, values)
-            db.setTransactionSuccessful()
-            return User(id = id, login = cleanLogin, name = cleanName, role = Role.VIEWER)
         } catch (e: SQLiteConstraintException) {
             throw IllegalArgumentException("Этот логин уже занят.", e)
-        } finally {
-            db.endTransaction()
         }
     }
 
@@ -161,8 +160,7 @@ class Accounts(private val db: SQLiteDatabase) {
         val cleanName = name.trim()
         require(cleanName.isNotEmpty()) { "Введите имя." }
 
-        db.beginTransaction()
-        try {
+        return db.transaction {
             val values = ContentValues().apply {
                 put("name", cleanName)
             }
@@ -170,12 +168,8 @@ class Accounts(private val db: SQLiteDatabase) {
             if (updated == 0) {
                 throw IllegalArgumentException("Пользователь не найден.")
             }
-            val user = findById(db, userId)
+            findById(db, userId)
                 ?: throw IllegalArgumentException("Пользователь не найден.")
-            db.setTransactionSuccessful()
-            return user
-        } finally {
-            db.endTransaction()
         }
     }
 
@@ -213,21 +207,19 @@ class Accounts(private val db: SQLiteDatabase) {
      * пользователь не найден, целевая учётка — администратор или схема БД запрещает роль.
      */
     fun setCashier(adminId: Long, userId: Long, cashier: Boolean) {
-        db.beginTransaction()
         try {
-            requireAdmin(db, adminId)
-            val target = findById(db, userId)
-                ?: throw IllegalArgumentException("Пользователь не найден.")
-            require(!target.admin) { "Нельзя изменять роль администратора." }
+            db.transaction {
+                requireAdmin(db, adminId)
+                val target = findById(db, userId)
+                    ?: throw IllegalArgumentException("Пользователь не найден.")
+                require(!target.admin) { "Нельзя изменять роль администратора." }
 
-            val newRole = if (cashier) Role.CASHIER else Role.VIEWER
-            val values = ContentValues().apply { put("role", newRole.name) }
-            db.update("users", values, "id = ?", arrayOf(userId.toString()))
-            db.setTransactionSuccessful()
+                val newRole = if (cashier) Role.CASHIER else Role.VIEWER
+                val values = ContentValues().apply { put("role", newRole.name) }
+                db.update("users", values, "id = ?", arrayOf(userId.toString()))
+            }
         } catch (e: SQLiteConstraintException) {
             throw IllegalArgumentException("Не удалось изменить роль пользователя.", e)
-        } finally {
-            db.endTransaction()
         }
     }
 
@@ -270,8 +262,7 @@ class Accounts(private val db: SQLiteDatabase) {
          * Используется для миграции схемы v1 в v2 и не обращается к роли `CASHIER`.
          */
         fun migrate(db: SQLiteDatabase) {
-            db.beginTransaction()
-            try {
+            db.transaction {
                 val columns = existingColumns(db, "users")
                 if (COLUMN_SALT !in columns) {
                     db.execSQL("ALTER TABLE users ADD COLUMN $COLUMN_SALT TEXT NOT NULL DEFAULT ''")
@@ -281,10 +272,6 @@ class Accounts(private val db: SQLiteDatabase) {
                 }
 
                 ensureDemoAccounts(db)
-
-                db.setTransactionSuccessful()
-            } finally {
-                db.endTransaction()
             }
         }
 
@@ -296,12 +283,8 @@ class Accounts(private val db: SQLiteDatabase) {
          * уже занят, подбирается свободный логин с числовым суффиксом.
          */
         fun seedCashier(db: SQLiteDatabase) {
-            db.beginTransaction()
-            try {
-                if (hasCashier(db)) {
-                    db.setTransactionSuccessful()
-                    return
-                }
+            db.transaction {
+                if (hasCashier(db)) return@transaction
 
                 val login = findFreeCashierLogin(db)
                 val (salt, hash) = hashPassword(CASHIER_PASSWORD)
@@ -313,9 +296,6 @@ class Accounts(private val db: SQLiteDatabase) {
                     put(COLUMN_HASH, hash)
                 }
                 db.insertOrThrow("users", null, values)
-                db.setTransactionSuccessful()
-            } finally {
-                db.endTransaction()
             }
         }
 

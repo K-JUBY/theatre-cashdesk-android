@@ -5,6 +5,7 @@ import android.content.Context
 import android.database.Cursor
 import android.database.sqlite.SQLiteConstraintException
 import android.database.sqlite.SQLiteDatabase
+import androidx.core.database.sqlite.transaction
 import android.database.sqlite.SQLiteOpenHelper
 import java.time.Instant
 import java.time.LocalDate
@@ -63,30 +64,28 @@ class BoxOffice(context: Context, name: String? = DB_NAME) : AutoCloseable {
 
     private fun createOrder(userId: Long, show: Show, seats: Set<Int>, role: Role) {
         val db = dbHelper.writableDatabase
-        db.beginTransaction()
         try {
-            val currentShow = findShow(db, show.id)
-                ?: throw IllegalArgumentException("Показ не найден.")
-            requireShowMatches(currentShow, show)
+            db.transaction {
+                val currentShow = findShow(db, show.id)
+                    ?: throw IllegalArgumentException("Показ не найден.")
+                requireShowMatches(currentShow, show)
 
-            val now = Instant.now().epochSecond
-            validatePurchase(currentShow, seats, now)
-            requireRole(db, userId, role)
+                val now = Instant.now().epochSecond
+                validatePurchase(currentShow, seats, now)
+                requireRole(db, userId, role)
 
-            val conflicts = seats.intersect(querySoldSeats(db, currentShow.id)).sorted()
-            require(conflicts.isEmpty()) {
-                "Места уже проданы: ${conflicts.joinToString(", ")}."
+                val conflicts = seats.intersect(querySoldSeats(db, currentShow.id)).sorted()
+                require(conflicts.isEmpty()) {
+                    "Места уже проданы: ${conflicts.joinToString(", ")}."
+                }
+
+                insertOrder(db, userId, currentShow, seats.sorted(), now, role)
             }
-
-            insertOrder(db, userId, currentShow, seats.sorted(), now, role)
-            db.setTransactionSuccessful()
         } catch (e: SQLiteConstraintException) {
             throw IllegalArgumentException(
                 "Не удалось оформить заказ: одно или несколько мест уже заняты или указаны неверно.",
                 e,
             )
-        } finally {
-            db.endTransaction()
         }
     }
 
@@ -464,10 +463,10 @@ class BoxOffice(context: Context, name: String? = DB_NAME) : AutoCloseable {
 
             val todayMoscow = LocalDate.now(MoscowZone)
             insertShow(db, seagullId, moscowEpochSeconds(todayMoscow.plusDays(1), 19, 0), 1200, hallId = 1)
-            insertShow(db, inspectorId, moscowEpochSeconds(todayMoscow.plusDays(2), 19, 0), 1000, hallId = 2)
-            insertShow(db, nutcrackerId, moscowEpochSeconds(todayMoscow.plusDays(3), 17, 0), 1800, hallId = 3)
-            insertShow(db, seagullId, moscowEpochSeconds(todayMoscow.plusDays(4), 18, 30), 1400, hallId = 2)
-            insertShow(db, oneginId, moscowEpochSeconds(todayMoscow.plusDays(5), 19, 0), 1600, hallId = 1)
+            insertShow(db, inspectorId, moscowEpochSeconds(todayMoscow.plusDays(14), 19, 0), 1000, hallId = 2)
+            insertShow(db, nutcrackerId, moscowEpochSeconds(todayMoscow.plusDays(16), 17, 0), 1800, hallId = 3)
+            insertShow(db, seagullId, moscowEpochSeconds(todayMoscow.plusDays(21), 18, 30), 1400, hallId = 2)
+            insertShow(db, oneginId, moscowEpochSeconds(todayMoscow.plusDays(28), 19, 0), 1600, hallId = 1)
         }
 
         private fun insertUser(

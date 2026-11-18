@@ -68,3 +68,13 @@ fun validatePurchase(show: Show, seats: Set<Int>, now: Long) {
 
 /** Стоимость выбранных мест по единому тарифу показа. */
 fun ticketTotal(price: Int, count: Int): Int = price * count
+
+/** Время окончания показа в секундах Unix. */
+internal fun endSeconds(startsAt: Long, durationMinutes: Int): Long {
+    val durationSeconds = durationMinutes.toLong() * 60L
+    return try {
+        Math.addExact(startsAt, durationSeconds)
+    } catch (e: ArithmeticException) {
+        throw IllegalArgumentException("Некорректное время окончания показа.", e)
+    }
+}

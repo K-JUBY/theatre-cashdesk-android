@@ -2,6 +2,7 @@ package ru.volgin.kassa
 
 import android.content.ContentValues
 import android.database.sqlite.SQLiteDatabase
+import androidx.core.database.sqlite.transaction
 import java.time.Instant
 
 /** Сведения о билете для рабочего места кассира. */
@@ -172,23 +173,9 @@ class TicketDesk(private val db: SQLiteDatabase, private val cashierId: Long) {
     }
 
     private fun <T> inTransaction(block: () -> T): T {
-        db.beginTransaction()
-        try {
+        return db.transaction {
             requireCashier()
-            val result = block()
-            db.setTransactionSuccessful()
-            return result
-        } finally {
-            db.endTransaction()
-        }
-    }
-
-    private fun endSeconds(startsAt: Long, durationMinutes: Int): Long {
-        val durationSeconds = durationMinutes.toLong() * SECONDS_PER_MINUTE
-        return try {
-            Math.addExact(startsAt, durationSeconds)
-        } catch (e: ArithmeticException) {
-            throw IllegalArgumentException("Некорректное время окончания показа.", e)
+            block()
         }
     }
 
@@ -202,6 +189,5 @@ class TicketDesk(private val db: SQLiteDatabase, private val cashierId: Long) {
         const val STATUS_SOLD = "SOLD"
         const val STATUS_USED = "USED"
         const val STATUS_REFUNDED = "REFUNDED"
-        const val SECONDS_PER_MINUTE = 60L
     }
 }

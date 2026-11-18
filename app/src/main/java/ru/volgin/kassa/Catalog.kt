@@ -4,6 +4,7 @@ import android.content.ContentValues
 import android.database.Cursor
 import android.database.sqlite.SQLiteConstraintException
 import android.database.sqlite.SQLiteDatabase
+import androidx.core.database.sqlite.transaction
 import java.time.Instant
 
 /** Жанр спектакля. */
@@ -325,15 +326,13 @@ class Catalog(private val db: SQLiteDatabase, private val userId: Long) {
     }
 
     private fun inTransaction(block: () -> Unit) {
-        db.beginTransaction()
         try {
-            requireAdmin()
-            block()
-            db.setTransactionSuccessful()
+            db.transaction {
+                requireAdmin()
+                block()
+            }
         } catch (e: SQLiteConstraintException) {
             throw IllegalArgumentException("Операция нарушает ограничения базы данных.", e)
-        } finally {
-            db.endTransaction()
         }
     }
 
@@ -442,18 +441,8 @@ class Catalog(private val db: SQLiteDatabase, private val userId: Long) {
         }
     }
 
-    private fun endSeconds(startsAt: Long, durationMinutes: Int): Long {
-        val durationSeconds = durationMinutes.toLong() * SECONDS_PER_MINUTE
-        return try {
-            Math.addExact(startsAt, durationSeconds)
-        } catch (e: ArithmeticException) {
-            throw IllegalArgumentException("Некорректное время окончания показа.", e)
-        }
-    }
-
     private companion object {
         const val ADMIN_ROLE = "ADMIN"
-        const val SECONDS_PER_MINUTE = 60L
         const val SLOT_SELECT =
             "SELECT s.id, s.play_id, s.starts_at, s.price, " +
                 "EXISTS(SELECT 1 FROM tickets t WHERE t.show_id = s.id), s.hall_id " +
