@@ -52,7 +52,7 @@ private fun FilterButton(
 internal fun HallFilter(
     halls: List<Hall>,
     selectedId: Long?,
-    modifier: Modifier = Modifier.fillMaxWidth(),
+    modifier: Modifier = Modifier,
     enabled: Boolean = true,
     onSelect: (Long?) -> Unit,
 ) {
@@ -60,7 +60,7 @@ internal fun HallFilter(
         halls.distinctBy { it.id }.sortedBy { it.name.lowercase(RuLocale) }
     }
     OptionFilter("Зал", "Все залы", options, options.find { it.id == selectedId },
-        { it.name }, modifier, enabled) { onSelect(it?.id) }
+        { it.name }, modifier.fillMaxWidth(), enabled) { onSelect(it?.id) }
 }
 
 @Composable
