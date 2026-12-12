@@ -1,0 +1,86 @@
+// Концептуальная модель данных «Театральная касса» в нотации Чена
+// Монохромный стиль по образцу Рисунка Б.2 ПЗ Волкова М. С.
+
+graph chen_er {
+    graph [fontname="Liberation Sans", bgcolor="white", splines=ortho, overlap=false];
+    node [fontname="Liberation Sans", color="#222222", fillcolor="white", style="filled", fontsize=12];
+    edge [fontname="Liberation Sans", color="#2A2A2A", fontsize=11];
+
+    // Сущности
+    GENRE  [shape=box, label="ЖАНР"];
+    PLAY   [shape=box, label="СПЕКТАКЛЬ"];
+    HALL   [shape=box, label="ЗАЛ"];
+    SHOW   [shape=box, label="ПОКАЗ"];
+    USER   [shape=box, label="ПОЛЬЗОВАТЕЛЬ"];
+    ORDER  [shape=box, label="ЗАКАЗ"];
+    TICKET [shape=box, label="БИЛЕТ"];
+
+    // Основные атрибуты предметной области (ключевые подчёркнуты)
+    a_genre_1  [shape=ellipse, label=<<U>ID</U>, название>];
+
+    a_play_1   [shape=ellipse, label=<<U>ID</U>, название>];
+    a_play_2   [shape=ellipse, label="описание"];
+    a_play_3   [shape=ellipse, label="длительность,\nвозраст"];
+
+    a_hall_1   [shape=ellipse, label=<<U>ID</U>, название>];
+    a_hall_2   [shape=ellipse, label="ряды,\nместа в ряду"];
+
+    a_show_1   [shape=ellipse, label=<<U>ID</U>, дата\nи время>];
+    a_show_2   [shape=ellipse, label="цена билета"];
+
+    a_user_1   [shape=ellipse, label=<<U>ID</U>, логин>];
+    a_user_2   [shape=ellipse, label="имя, роль"];
+
+    a_order_1  [shape=ellipse, label=<<U>ID</U>, дата\nоформления>];
+    a_order_2  [shape=ellipse, label="роль\nоформления"];
+
+    a_ticket_1 [shape=ellipse, label=<<U>ID</U>, место,\nцена>];
+    a_ticket_2 [shape=ellipse, label="статус,\nвремя обработки"];
+
+    // Связи
+    r_classify [shape=diamond, label="Классифицирует"];
+    r_plan     [shape=diamond, label="Планируется\nкак"];
+    r_host     [shape=diamond, label="Принимает"];
+    r_collect  [shape=diamond, label="Оформляется\nв"];
+    r_place    [shape=diamond, label="Оформляет"];
+    r_include  [shape=diamond, label="Включает"];
+    r_process  [shape=diamond, label="Обрабатывает\n(кассир)"];
+
+    // Связи атрибутов с сущностями
+    GENRE  -- a_genre_1;
+    PLAY   -- a_play_1;
+    PLAY   -- a_play_2;
+    PLAY   -- a_play_3;
+    HALL   -- a_hall_1;
+    HALL   -- a_hall_2;
+    SHOW   -- a_show_1;
+    SHOW   -- a_show_2;
+    USER   -- a_user_1;
+    USER   -- a_user_2;
+    ORDER  -- a_order_1;
+    ORDER  -- a_order_2;
+    TICKET -- a_ticket_1;
+    TICKET -- a_ticket_2;
+
+    // Связи сущностей с кратностями
+    GENRE  -- r_classify [label="1"];
+    r_classify -- PLAY   [label="0..N"];
+
+    PLAY   -- r_plan     [label="1"];
+    r_plan -- SHOW       [label="0..N"];
+
+    HALL   -- r_host     [label="1"];
+    r_host -- SHOW       [label="0..N"];
+
+    SHOW   -- r_collect  [label="1"];
+    r_collect -- ORDER   [label="0..N"];
+
+    USER   -- r_place    [label="1"];
+    r_place -- ORDER     [label="0..N"];
+
+    ORDER  -- r_include  [label="1"];
+    r_include -- TICKET  [label="1..N"];
+
+    USER   -- r_process  [label="0..1"];
+    r_process -- TICKET  [label="0..N"];
+}

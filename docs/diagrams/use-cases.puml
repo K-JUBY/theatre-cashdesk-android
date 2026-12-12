@@ -1,0 +1,65 @@
+@startuml
+' UML-диаграмма вариантов использования «Театральная касса»
+' Монохромный стиль по образцу Рисунка Б.1 ПЗ Волкова М. С.
+
+left to right direction
+skinparam shadowing false
+skinparam monochrome true
+skinparam packageStyle rectangle
+skinparam usecaseBackgroundColor #FFFFFF
+skinparam usecaseBorderColor #222222
+skinparam actorBorderColor #222222
+skinparam actorBackgroundColor #FFFFFF
+
+actor "Гость" as Guest
+actor "Зритель" as Viewer
+actor "Кассир" as Cashier
+actor "Администратор" as Admin
+
+rectangle "Мобильное приложение «Театральная касса»" {
+    usecase "Войти или\nзарегистрироваться" as UC_Auth
+    usecase "Просмотреть афишу\nи схему зала" as UC_Poster
+    usecase "Выбрать места" as UC_Seats
+
+    usecase "Купить билеты" as UC_Buy
+    usecase "Просмотреть\nисторию покупок" as UC_History
+
+    usecase "Продать билеты\nв кассе" as UC_Sell
+    usecase "Просмотреть\nпродажи" as UC_Sales
+    usecase "Найти билет\nпо номеру" as UC_Find
+    usecase "Отметить\nпроход" as UC_Admit
+    usecase "Оформить возврат\nдо начала" as UC_Refund
+    usecase "Просмотреть\nзагрузку залов" as UC_Occ
+
+    usecase "Управлять\nпрофилем" as UC_Profile
+
+    usecase "Управлять жанрами\nи спектаклями" as UC_Repertoire
+    usecase "Управлять залами\nи показами" as UC_Schedule
+    usecase "Назначать и снимать\nкассиров" as UC_Staff
+}
+
+Guest -- UC_Auth
+Guest -- UC_Poster
+
+Viewer -- UC_Poster
+Viewer -- UC_Buy
+Viewer -- UC_History
+Viewer -- UC_Profile
+UC_Buy ..> UC_Seats : <<include>>
+
+UC_Poster -- Cashier
+UC_Sell -- Cashier
+UC_Sales -- Cashier
+UC_Find -- Cashier
+UC_Occ -- Cashier
+UC_Profile -- Cashier
+UC_Sell ..> UC_Seats : <<include>>
+UC_Admit ..> UC_Find : <<extend>>
+UC_Refund ..> UC_Find : <<extend>>
+
+UC_Profile -- Admin
+UC_Repertoire -- Admin
+UC_Schedule -- Admin
+UC_Staff -- Admin
+
+@enduml

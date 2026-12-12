@@ -1,0 +1,69 @@
+%% Физическая ER-модель базы данных SQLite (kassa.db, DB_VERSION = 5)
+%% Нотация Crow's Foot по образцу Рисунка Б.3 ПЗ Волкова М. С.
+%% Сверено по BoxOffice.kt, Show.kt, Accounts.kt
+
+erDiagram
+    genres {
+        INTEGER id PK "AUTOINCREMENT"
+        TEXT name UK "NOT NULL, CHECK(length(trim(name)) > 0)"
+    }
+
+    halls {
+        INTEGER id PK "AUTOINCREMENT"
+        TEXT name UK "NOT NULL, CHECK(length(trim(name)) > 0)"
+        INTEGER rows "NOT NULL, CHECK(rows BETWEEN 1 AND 20)"
+        INTEGER seats_per_row "NOT NULL, CHECK(seats_per_row BETWEEN 1 AND 12)"
+    }
+
+    plays {
+        INTEGER id PK "AUTOINCREMENT"
+        TEXT title "NOT NULL, CHECK(length(trim(title)) > 0)"
+        TEXT description "NOT NULL"
+        INTEGER genre_id FK "NOT NULL, REFERENCES genres(id)"
+        INTEGER duration "NOT NULL, DEFAULT 120"
+        INTEGER age "NOT NULL, DEFAULT 0"
+    }
+
+    shows {
+        INTEGER id PK "AUTOINCREMENT"
+        INTEGER play_id FK "NOT NULL, REFERENCES plays(id)"
+        INTEGER hall_id FK "NOT NULL, REFERENCES halls(id)"
+        INTEGER starts_at "NOT NULL (Unix seconds)"
+        INTEGER price "NOT NULL, CHECK(price > 0)"
+    }
+
+    users {
+        INTEGER id PK "AUTOINCREMENT"
+        TEXT login UK "NOT NULL, CHECK(length(trim(login)) > 0)"
+        TEXT name "NOT NULL, CHECK(length(trim(name)) > 0)"
+        TEXT role "NOT NULL, CHECK(role IN ('VIEWER','ADMIN','CASHIER'))"
+        TEXT password_salt "NOT NULL, DEFAULT ''"
+        TEXT password_hash "NOT NULL, DEFAULT ''"
+    }
+
+    orders {
+        INTEGER id PK "AUTOINCREMENT"
+        INTEGER user_id FK "NOT NULL, REFERENCES users(id)"
+        INTEGER show_id FK "NOT NULL, REFERENCES shows(id)"
+        INTEGER created_at "NOT NULL (Unix seconds)"
+        TEXT order_role "NOT NULL, DEFAULT 'VIEWER', CHECK('VIEWER'|'CASHIER')"
+    }
+
+    tickets {
+        INTEGER id PK "AUTOINCREMENT"
+        INTEGER order_id FK "NOT NULL"
+        INTEGER show_id FK "NOT NULL"
+        INTEGER seat "NOT NULL, CHECK(seat > 0)"
+        INTEGER price "NOT NULL, CHECK(price > 0)"
+        TEXT status "NOT NULL, DEFAULT 'SOLD', CHECK('SOLD'|'USED'|'REFUNDED')"
+        INTEGER processed_by FK "NULLABLE, REFERENCES users(id)"
+        INTEGER processed_at "NULLABLE (Unix seconds)"
+    }
+
+    genres ||--o{ plays : "genre_id"
+    halls ||--o{ shows : "hall_id"
+    plays ||--o{ shows : "play_id"
+    shows ||--o{ orders : "show_id"
+    users ||--o{ orders : "user_id"
+    orders ||--o{ tickets : "(order_id, show_id)"
+    users |o--o{ tickets : "processed_by (0..1)"

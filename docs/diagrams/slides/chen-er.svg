@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1560" height="780" viewBox="0 0 1560 780">
+  <title>Концептуальная модель данных в нотации Чена (слайд 16:9)</title>
+  <rect x="0" y="0" width="1560" height="780" fill="#FFFFFF"/>
+  <rect x="42.0" y="169.0" width="152.0" height="54.0" fill="#FFFFFF" stroke="#222222" stroke-width="2.30"/>
+  <text x="118.0" y="202.5" text-anchor="middle" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="18.0" font-weight="700" fill="#111111">ЖАНР</text>
+  <rect x="459.0" y="169.0" width="186.0" height="54.0" fill="#FFFFFF" stroke="#222222" stroke-width="2.30"/>
+  <text x="552.0" y="202.5" text-anchor="middle" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="18.0" font-weight="700" fill="#111111">СПЕКТАКЛЬ</text>
+  <rect x="927.0" y="169.0" width="162.0" height="54.0" fill="#FFFFFF" stroke="#222222" stroke-width="2.30"/>
+  <text x="1008.0" y="202.5" text-anchor="middle" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="18.0" font-weight="700" fill="#111111">ПОКАЗ</text>
+  <rect x="1358.0" y="169.0" width="148.0" height="54.0" fill="#FFFFFF" stroke="#222222" stroke-width="2.30"/>
+  <text x="1432.0" y="202.5" text-anchor="middle" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="18.0" font-weight="700" fill="#111111">ЗАЛ</text>
+  <rect x="117.0" y="505.0" width="214.0" height="54.0" fill="#FFFFFF" stroke="#222222" stroke-width="2.30"/>
+  <text x="224.0" y="538.5" text-anchor="middle" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="18.0" font-weight="700" fill="#111111">ПОЛЬЗОВАТЕЛЬ</text>
+  <rect x="927.0" y="505.0" width="162.0" height="54.0" fill="#FFFFFF" stroke="#222222" stroke-width="2.30"/>
+  <text x="1008.0" y="538.5" text-anchor="middle" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="18.0" font-weight="700" fill="#111111">ЗАКАЗ</text>
+  <rect x="1337.0" y="505.0" width="162.0" height="54.0" fill="#FFFFFF" stroke="#222222" stroke-width="2.30"/>
+  <text x="1418.0" y="538.5" text-anchor="middle" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="18.0" font-weight="700" fill="#111111">БИЛЕТ</text>
+  <line x1="194.0" y1="196.0" x2="240.0" y2="196.0" stroke="#2A2A2A" stroke-width="2.00"/>
+  <line x1="412.0" y1="196.0" x2="459.0" y2="196.0" stroke="#2A2A2A" stroke-width="2.00"/>
+  <polygon points="326.0,158.0 412.0,196.0 326.0,234.0 240.0,196.0" fill="#FFFFFF" stroke="#222222" stroke-width="2.00" stroke-linejoin="miter"/>
+  <text x="326.0" y="200.3" text-anchor="middle" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="14.5" font-weight="400" fill="#111111">Классифицирует</text>
+  <rect x="210.5" y="167.0" width="15.0" height="19.5" fill="#FFFFFF" stroke="none" stroke-width="0.00"/>
+  <text x="218.0" y="182.0" text-anchor="middle" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="16.0" font-weight="700" fill="#111111">1</text>
+  <rect x="417.5" y="167.0" width="35.0" height="19.5" fill="#FFFFFF" stroke="none" stroke-width="0.00"/>
+  <text x="435.0" y="182.0" text-anchor="middle" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="16.0" font-weight="700" fill="#111111">0..N</text>
+  <line x1="645.0" y1="196.0" x2="700.0" y2="196.0" stroke="#2A2A2A" stroke-width="2.00"/>
+  <line x1="872.0" y1="196.0" x2="927.0" y2="196.0" stroke="#2A2A2A" stroke-width="2.00"/>
+  <polygon points="786.0,156.0 872.0,196.0 786.0,236.0 700.0,196.0" fill="#FFFFFF" stroke="#222222" stroke-width="2.00" stroke-linejoin="miter"/>
+  <text x="786.0" y="192.1" text-anchor="middle" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="14.5" font-weight="400" fill="#111111">Планируется</text>
+  <text x="786.0" y="208.7" text-anchor="middle" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="14.0" font-weight="400" fill="#111111">как</text>
+  <rect x="664.5" y="167.0" width="15.0" height="19.5" fill="#FFFFFF" stroke="none" stroke-width="0.00"/>
+  <text x="672.0" y="182.0" text-anchor="middle" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="16.0" font-weight="700" fill="#111111">1</text>
+  <rect x="880.5" y="167.0" width="35.0" height="19.5" fill="#FFFFFF" stroke="none" stroke-width="0.00"/>
+  <text x="898.0" y="182.0" text-anchor="middle" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="16.0" font-weight="700" fill="#111111">0..N</text>
+  <line x1="1089.0" y1="196.0" x2="1148.0" y2="196.0" stroke="#2A2A2A" stroke-width="2.00"/>
+  <line x1="1300.0" y1="196.0" x2="1358.0" y2="196.0" stroke="#2A2A2A" stroke-width="2.00"/>
+  <polygon points="1224.0,160.0 1300.0,196.0 1224.0,232.0 1148.0,196.0" fill="#FFFFFF" stroke="#222222" stroke-width="2.00" stroke-linejoin="miter"/>
+  <text x="1224.0" y="200.5" text-anchor="middle" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="15.0" font-weight="400" fill="#111111">Принимает</text>
+  <rect x="1100.5" y="167.0" width="35.0" height="19.5" fill="#FFFFFF" stroke="none" stroke-width="0.00"/>
+  <text x="1118.0" y="182.0" text-anchor="middle" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="16.0" font-weight="700" fill="#111111">0..N</text>
+  <rect x="1322.5" y="167.0" width="15.0" height="19.5" fill="#FFFFFF" stroke="none" stroke-width="0.00"/>
+  <text x="1330.0" y="182.0" text-anchor="middle" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="16.0" font-weight="700" fill="#111111">1</text>
+  <line x1="1008.0" y1="223.0" x2="1008.0" y2="316.0" stroke="#2A2A2A" stroke-width="2.00"/>
+  <line x1="1008.0" y1="396.0" x2="1008.0" y2="505.0" stroke="#2A2A2A" stroke-width="2.00"/>
+  <polygon points="1008.0,316.0 1100.0,356.0 1008.0,396.0 916.0,356.0" fill="#FFFFFF" stroke="#222222" stroke-width="2.00" stroke-linejoin="miter"/>
+  <text x="1008.0" y="352.1" text-anchor="middle" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="14.5" font-weight="400" fill="#111111">Оформляется</text>
+  <text x="1008.0" y="368.7" text-anchor="middle" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="14.0" font-weight="400" fill="#111111">в</text>
+  <rect x="1025.0" y="261.0" width="15.0" height="19.5" fill="#FFFFFF" stroke="none" stroke-width="0.00"/>
+  <text x="1028.0" y="276.0" text-anchor="start" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="16.0" font-weight="700" fill="#111111">1</text>
+  <rect x="1025.0" y="473.0" width="35.0" height="19.5" fill="#FFFFFF" stroke="none" stroke-width="0.00"/>
+  <text x="1028.0" y="488.0" text-anchor="start" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="16.0" font-weight="700" fill="#111111">0..N</text>
+  <line x1="331.0" y1="532.0" x2="546.0" y2="532.0" stroke="#2A2A2A" stroke-width="2.00"/>
+  <line x1="706.0" y1="532.0" x2="927.0" y2="532.0" stroke="#2A2A2A" stroke-width="2.00"/>
+  <polygon points="626.0,496.0 706.0,532.0 626.0,568.0 546.0,532.0" fill="#FFFFFF" stroke="#222222" stroke-width="2.00" stroke-linejoin="miter"/>
+  <text x="626.0" y="536.5" text-anchor="middle" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="15.0" font-weight="400" fill="#111111">Оформляет</text>
+  <rect x="424.5" y="503.0" width="15.0" height="19.5" fill="#FFFFFF" stroke="none" stroke-width="0.00"/>
+  <text x="432.0" y="518.0" text-anchor="middle" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="16.0" font-weight="700" fill="#111111">1</text>
+  <rect x="798.5" y="503.0" width="35.0" height="19.5" fill="#FFFFFF" stroke="none" stroke-width="0.00"/>
+  <text x="816.0" y="518.0" text-anchor="middle" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="16.0" font-weight="700" fill="#111111">0..N</text>
+  <line x1="1089.0" y1="532.0" x2="1139.0" y2="532.0" stroke="#2A2A2A" stroke-width="2.00"/>
+  <line x1="1287.0" y1="532.0" x2="1337.0" y2="532.0" stroke="#2A2A2A" stroke-width="2.00"/>
+  <polygon points="1213.0,496.0 1287.0,532.0 1213.0,568.0 1139.0,532.0" fill="#FFFFFF" stroke="#222222" stroke-width="2.00" stroke-linejoin="miter"/>
+  <text x="1213.0" y="536.5" text-anchor="middle" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="15.0" font-weight="400" fill="#111111">Включает</text>
+  <rect x="1106.5" y="503.0" width="15.0" height="19.5" fill="#FFFFFF" stroke="none" stroke-width="0.00"/>
+  <text x="1114.0" y="518.0" text-anchor="middle" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="16.0" font-weight="700" fill="#111111">1</text>
+  <rect x="1294.5" y="503.0" width="35.0" height="19.5" fill="#FFFFFF" stroke="none" stroke-width="0.00"/>
+  <text x="1312.0" y="518.0" text-anchor="middle" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="16.0" font-weight="700" fill="#111111">1..N</text>
+  <polyline points="224.0,559.0 224.0,684.0 730.0,684.0" fill="none" stroke="#2A2A2A" stroke-width="2.00" stroke-linejoin="miter"/>
+  <polyline points="918.0,684.0 1368.0,684.0 1368.0,559.0" fill="none" stroke="#2A2A2A" stroke-width="2.00" stroke-linejoin="miter"/>
+  <polygon points="824.0,642.0 918.0,684.0 824.0,726.0 730.0,684.0" fill="#FFFFFF" stroke="#222222" stroke-width="2.00" stroke-linejoin="miter"/>
+  <text x="824.0" y="680.1" text-anchor="middle" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="14.5" font-weight="400" fill="#111111">Обрабатывает</text>
+  <text x="824.0" y="696.7" text-anchor="middle" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="14.0" font-weight="400" fill="#4F4F4F">(кассир)</text>
+  <rect x="241.0" y="611.0" width="33.0" height="19.5" fill="#FFFFFF" stroke="none" stroke-width="0.00"/>
+  <text x="244.0" y="626.0" text-anchor="start" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="16.0" font-weight="700" fill="#111111">0..1</text>
+  <rect x="1320.0" y="611.0" width="35.0" height="19.5" fill="#FFFFFF" stroke="none" stroke-width="0.00"/>
+  <text x="1352.0" y="626.0" text-anchor="end" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="16.0" font-weight="700" fill="#111111">0..N</text>
+  <line x1="118.0" y1="82.0" x2="118.0" y2="169.0" stroke="#2A2A2A" stroke-width="1.60"/>
+  <ellipse cx="118.0" cy="82.0" rx="96.0" ry="30.0" fill="#FFFFFF" stroke="#222222" stroke-width="1.70"/>
+  <text x="118.0" y="86.6" text-anchor="middle" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="15.2" fill="#111111"><tspan text-decoration="underline">ID</tspan><tspan>, название</tspan></text>
+  <line x1="456.0" y1="74.0" x2="510.0" y2="169.0" stroke="#2A2A2A" stroke-width="1.60"/>
+  <ellipse cx="456.0" cy="74.0" rx="96.0" ry="30.0" fill="#FFFFFF" stroke="#222222" stroke-width="1.70"/>
+  <text x="456.0" y="78.6" text-anchor="middle" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="15.2" fill="#111111"><tspan text-decoration="underline">ID</tspan><tspan>, название</tspan></text>
+  <line x1="654.0" y1="74.0" x2="596.0" y2="169.0" stroke="#2A2A2A" stroke-width="1.60"/>
+  <ellipse cx="654.0" cy="74.0" rx="86.0" ry="29.0" fill="#FFFFFF" stroke="#222222" stroke-width="1.70"/>
+  <text x="654.0" y="78.6" text-anchor="middle" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="15.2" fill="#111111"><tspan>описание</tspan></text>
+  <line x1="552.0" y1="314.0" x2="552.0" y2="223.0" stroke="#2A2A2A" stroke-width="1.60"/>
+  <ellipse cx="552.0" cy="314.0" rx="98.0" ry="35.0" fill="#FFFFFF" stroke="#222222" stroke-width="1.70"/>
+  <text x="552.0" y="309.2" text-anchor="middle" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="15.2" fill="#111111"><tspan>длительность,</tspan></text>
+  <text x="552.0" y="327.9" text-anchor="middle" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="15.2" fill="#111111"><tspan>возраст</tspan></text>
+  <line x1="914.0" y1="74.0" x2="974.0" y2="169.0" stroke="#2A2A2A" stroke-width="1.60"/>
+  <ellipse cx="914.0" cy="74.0" rx="96.0" ry="34.0" fill="#FFFFFF" stroke="#222222" stroke-width="1.70"/>
+  <text x="914.0" y="69.2" text-anchor="middle" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="15.2" fill="#111111"><tspan text-decoration="underline">ID</tspan><tspan>, дата</tspan></text>
+  <text x="914.0" y="87.9" text-anchor="middle" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="15.2" fill="#111111"><tspan>и время</tspan></text>
+  <line x1="1112.0" y1="74.0" x2="1046.0" y2="169.0" stroke="#2A2A2A" stroke-width="1.60"/>
+  <ellipse cx="1112.0" cy="74.0" rx="92.0" ry="30.0" fill="#FFFFFF" stroke="#222222" stroke-width="1.70"/>
+  <text x="1112.0" y="78.6" text-anchor="middle" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="15.2" fill="#111111"><tspan>цена билета</tspan></text>
+  <line x1="1432.0" y1="78.0" x2="1432.0" y2="169.0" stroke="#2A2A2A" stroke-width="1.60"/>
+  <ellipse cx="1432.0" cy="78.0" rx="96.0" ry="30.0" fill="#FFFFFF" stroke="#222222" stroke-width="1.70"/>
+  <text x="1432.0" y="82.6" text-anchor="middle" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="15.2" fill="#111111"><tspan text-decoration="underline">ID</tspan><tspan>, название</tspan></text>
+  <line x1="1432.0" y1="314.0" x2="1432.0" y2="223.0" stroke="#2A2A2A" stroke-width="1.60"/>
+  <ellipse cx="1432.0" cy="314.0" rx="98.0" ry="35.0" fill="#FFFFFF" stroke="#222222" stroke-width="1.70"/>
+  <text x="1432.0" y="309.2" text-anchor="middle" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="15.2" fill="#111111"><tspan>ряды,</tspan></text>
+  <text x="1432.0" y="327.9" text-anchor="middle" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="15.2" fill="#111111"><tspan>места в ряду</tspan></text>
+  <line x1="126.0" y1="422.0" x2="184.0" y2="505.0" stroke="#2A2A2A" stroke-width="1.60"/>
+  <ellipse cx="126.0" cy="422.0" rx="88.0" ry="30.0" fill="#FFFFFF" stroke="#222222" stroke-width="1.70"/>
+  <text x="126.0" y="426.6" text-anchor="middle" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="15.2" fill="#111111"><tspan text-decoration="underline">ID</tspan><tspan>, логин</tspan></text>
+  <line x1="320.0" y1="422.0" x2="268.0" y2="505.0" stroke="#2A2A2A" stroke-width="1.60"/>
+  <ellipse cx="320.0" cy="422.0" rx="88.0" ry="30.0" fill="#FFFFFF" stroke="#222222" stroke-width="1.70"/>
+  <text x="320.0" y="426.6" text-anchor="middle" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="15.2" fill="#111111"><tspan>имя, роль</tspan></text>
+  <line x1="832.0" y1="424.0" x2="952.0" y2="505.0" stroke="#2A2A2A" stroke-width="1.60"/>
+  <ellipse cx="832.0" cy="424.0" rx="96.0" ry="33.0" fill="#FFFFFF" stroke="#222222" stroke-width="1.70"/>
+  <text x="832.0" y="419.2" text-anchor="middle" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="15.2" fill="#111111"><tspan text-decoration="underline">ID</tspan><tspan>, дата</tspan></text>
+  <text x="832.0" y="437.9" text-anchor="middle" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="15.2" fill="#111111"><tspan>оформления</tspan></text>
+  <line x1="1148.0" y1="424.0" x2="1054.0" y2="505.0" stroke="#2A2A2A" stroke-width="1.60"/>
+  <ellipse cx="1148.0" cy="424.0" rx="88.0" ry="33.0" fill="#FFFFFF" stroke="#222222" stroke-width="1.70"/>
+  <text x="1148.0" y="419.2" text-anchor="middle" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="15.2" fill="#111111"><tspan>роль</tspan></text>
+  <text x="1148.0" y="437.9" text-anchor="middle" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="15.2" fill="#111111"><tspan>оформления</tspan></text>
+  <line x1="1364.0" y1="424.0" x2="1402.0" y2="505.0" stroke="#2A2A2A" stroke-width="1.60"/>
+  <ellipse cx="1364.0" cy="424.0" rx="90.0" ry="33.0" fill="#FFFFFF" stroke="#222222" stroke-width="1.70"/>
+  <text x="1364.0" y="419.2" text-anchor="middle" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="15.2" fill="#111111"><tspan text-decoration="underline">ID</tspan><tspan>, место,</tspan></text>
+  <text x="1364.0" y="437.9" text-anchor="middle" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="15.2" fill="#111111"><tspan>цена</tspan></text>
+  <line x1="1460.0" y1="694.0" x2="1460.0" y2="559.0" stroke="#2A2A2A" stroke-width="1.60"/>
+  <ellipse cx="1460.0" cy="694.0" rx="90.0" ry="34.0" fill="#FFFFFF" stroke="#222222" stroke-width="1.70"/>
+  <text x="1460.0" y="689.2" text-anchor="middle" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="15.2" fill="#111111"><tspan>статус, время</tspan></text>
+  <text x="1460.0" y="707.9" text-anchor="middle" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="15.2" fill="#111111"><tspan>обработки</tspan></text>
+</svg>

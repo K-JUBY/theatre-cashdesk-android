@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="990" viewBox="0 0 980 990">
+  <title>UML-диаграмма вариантов использования «Театральная касса»</title>
+  <rect x="0" y="0" width="980" height="990" fill="#FFFFFF"/>
+  <rect x="160.0" y="20.0" width="640.0" height="950.0" rx="20.0" ry="20.0" fill="#FFFFFF" stroke="#222222" stroke-width="1.70"/>
+  <text x="480.0" y="52.0" text-anchor="middle" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="16.5" font-weight="700" fill="#111111">Мобильное приложение «Театральная касса»</text>
+  <circle cx="74.0" cy="95.3" r="11.3" fill="#FFFFFF" stroke="#222222" stroke-width="1.65"/>
+  <line x1="74.0" y1="106.7" x2="74.0" y2="135.8" stroke="#222222" stroke-width="1.65"/>
+  <line x1="55.6" y1="117.5" x2="92.4" y2="117.5" stroke="#222222" stroke-width="1.65"/>
+  <line x1="74.0" y1="135.8" x2="58.9" y2="159.6" stroke="#222222" stroke-width="1.65"/>
+  <line x1="74.0" y1="135.8" x2="89.1" y2="159.6" stroke="#222222" stroke-width="1.65"/>
+  <text x="74.0" y="179.0" text-anchor="middle" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="14.0" font-weight="700" fill="#111111">Гость</text>
+  <circle cx="74.0" cy="351.3" r="11.3" fill="#FFFFFF" stroke="#222222" stroke-width="1.65"/>
+  <line x1="74.0" y1="362.7" x2="74.0" y2="391.8" stroke="#222222" stroke-width="1.65"/>
+  <line x1="55.6" y1="373.5" x2="92.4" y2="373.5" stroke="#222222" stroke-width="1.65"/>
+  <line x1="74.0" y1="391.8" x2="58.9" y2="415.6" stroke="#222222" stroke-width="1.65"/>
+  <line x1="74.0" y1="391.8" x2="89.1" y2="415.6" stroke="#222222" stroke-width="1.65"/>
+  <text x="74.0" y="435.0" text-anchor="middle" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="14.0" font-weight="700" fill="#111111">Зритель</text>
+  <circle cx="890.0" cy="493.3" r="11.3" fill="#FFFFFF" stroke="#222222" stroke-width="1.65"/>
+  <line x1="890.0" y1="504.7" x2="890.0" y2="533.8" stroke="#222222" stroke-width="1.65"/>
+  <line x1="871.6" y1="515.5" x2="908.4" y2="515.5" stroke="#222222" stroke-width="1.65"/>
+  <line x1="890.0" y1="533.8" x2="874.9" y2="557.6" stroke="#222222" stroke-width="1.65"/>
+  <line x1="890.0" y1="533.8" x2="905.1" y2="557.6" stroke="#222222" stroke-width="1.65"/>
+  <text x="890.0" y="577.0" text-anchor="middle" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="14.0" font-weight="700" fill="#111111">Кассир</text>
+  <circle cx="890.0" cy="813.0" r="11.0" fill="#FFFFFF" stroke="#222222" stroke-width="1.65"/>
+  <line x1="890.0" y1="824.0" x2="890.0" y2="852.4" stroke="#222222" stroke-width="1.65"/>
+  <line x1="872.1" y1="834.5" x2="907.9" y2="834.5" stroke="#222222" stroke-width="1.65"/>
+  <line x1="890.0" y1="852.4" x2="875.3" y2="875.5" stroke="#222222" stroke-width="1.65"/>
+  <line x1="890.0" y1="852.4" x2="904.7" y2="875.5" stroke="#222222" stroke-width="1.65"/>
+  <text x="890.0" y="894.2" text-anchor="middle" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="13.5" font-weight="700" fill="#111111">Администратор</text>
+  <line x1="184.0" y1="148.0" x2="776.0" y2="148.0" stroke="#DCDCDC" stroke-width="0.95" stroke-dasharray="5 4"/>
+  <line x1="184.0" y1="246.0" x2="776.0" y2="246.0" stroke="#DCDCDC" stroke-width="0.95" stroke-dasharray="5 4"/>
+  <line x1="184.0" y1="492.0" x2="776.0" y2="492.0" stroke="#DCDCDC" stroke-width="0.95" stroke-dasharray="5 4"/>
+  <line x1="184.0" y1="682.0" x2="776.0" y2="682.0" stroke="#DCDCDC" stroke-width="0.95" stroke-dasharray="5 4"/>
+  <line x1="184.0" y1="764.0" x2="776.0" y2="764.0" stroke="#DCDCDC" stroke-width="0.95" stroke-dasharray="5 4"/>
+  <ellipse cx="362.0" cy="102.0" rx="134.0" ry="30.0" fill="#FFFFFF" stroke="#222222" stroke-width="1.45"/>
+  <text x="362.0" y="97.8" text-anchor="middle" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="13.0" font-weight="400" fill="#111111">Войти или</text>
+  <text x="362.0" y="114.0" text-anchor="middle" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="13.0" font-weight="400" fill="#111111">зарегистрироваться</text>
+  <line x1="98.0" y1="120.0" x2="228.0" y2="102.0" stroke="#2A2A2A" stroke-width="1.40"/>
+  <ellipse cx="480.0" cy="196.0" rx="146.0" ry="30.0" fill="#FFFFFF" stroke="#222222" stroke-width="1.45"/>
+  <text x="480.0" y="191.8" text-anchor="middle" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="13.0" font-weight="400" fill="#111111">Просмотреть афишу</text>
+  <text x="480.0" y="208.0" text-anchor="middle" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="13.0" font-weight="400" fill="#111111">и схему зала</text>
+  <line x1="98.0" y1="136.0" x2="334.0" y2="190.0" stroke="#2A2A2A" stroke-width="1.40"/>
+  <polyline points="98.0,372.0 180.0,260.0 180.0,202.0 334.0,202.0" fill="none" stroke="#2A2A2A" stroke-width="1.40" stroke-linejoin="miter"/>
+  <polyline points="866.0,508.0 780.0,260.0 780.0,196.0 626.0,196.0" fill="none" stroke="#2A2A2A" stroke-width="1.40" stroke-linejoin="miter"/>
+  <ellipse cx="304.0" cy="294.0" rx="96.0" ry="28.0" fill="#FFFFFF" stroke="#222222" stroke-width="1.45"/>
+  <text x="304.0" y="289.8" text-anchor="middle" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="13.0" font-weight="400" fill="#111111">Купить</text>
+  <text x="304.0" y="306.0" text-anchor="middle" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="13.0" font-weight="400" fill="#111111">билеты</text>
+  <ellipse cx="654.0" cy="294.0" rx="104.0" ry="28.0" fill="#FFFFFF" stroke="#222222" stroke-width="1.45"/>
+  <text x="654.0" y="289.8" text-anchor="middle" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="13.0" font-weight="400" fill="#111111">Продать билеты</text>
+  <text x="654.0" y="306.0" text-anchor="middle" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="13.0" font-weight="400" fill="#111111">в кассе</text>
+  <ellipse cx="480.0" cy="372.0" rx="86.0" ry="26.0" fill="#FFFFFF" stroke="#222222" stroke-width="1.45"/>
+  <text x="480.0" y="367.8" text-anchor="middle" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="13.0" font-weight="400" fill="#111111">Выбрать</text>
+  <text x="480.0" y="384.0" text-anchor="middle" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="13.0" font-weight="400" fill="#111111">места</text>
+  <ellipse cx="314.0" cy="444.0" rx="114.0" ry="29.0" fill="#FFFFFF" stroke="#222222" stroke-width="1.45"/>
+  <text x="314.0" y="439.8" text-anchor="middle" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="13.0" font-weight="400" fill="#111111">Просмотреть</text>
+  <text x="314.0" y="456.0" text-anchor="middle" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="13.0" font-weight="400" fill="#111111">историю покупок</text>
+  <ellipse cx="654.0" cy="444.0" rx="104.0" ry="28.0" fill="#FFFFFF" stroke="#222222" stroke-width="1.45"/>
+  <text x="654.0" y="439.8" text-anchor="middle" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="13.0" font-weight="400" fill="#111111">Просмотреть</text>
+  <text x="654.0" y="456.0" text-anchor="middle" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="13.0" font-weight="400" fill="#111111">продажи</text>
+  <line x1="98.0" y1="380.0" x2="208.0" y2="294.0" stroke="#2A2A2A" stroke-width="1.40"/>
+  <line x1="98.0" y1="389.0" x2="200.0" y2="444.0" stroke="#2A2A2A" stroke-width="1.40"/>
+  <line x1="866.0" y1="514.0" x2="758.0" y2="294.0" stroke="#2A2A2A" stroke-width="1.40"/>
+  <line x1="866.0" y1="522.0" x2="758.0" y2="444.0" stroke="#2A2A2A" stroke-width="1.40"/>
+  <line x1="375.3" y1="312.7" x2="416.1" y2="354.6" stroke="#2A2A2A" stroke-width="1.30" stroke-dasharray="5 4"/>
+  <polyline points="407.4,352.2 416.1,354.6 413.9,345.9" fill="none" stroke="#2A2A2A" stroke-width="1.30" stroke-linejoin="miter"/>
+  <rect x="340.3" y="329.0" width="54.0" height="14.7" fill="#FFFFFF" stroke="none" stroke-width="0.00"/>
+  <text x="367.3" y="339.2" text-anchor="middle" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="11.2" font-weight="400" fill="#111111">«include»</text>
+  <line x1="576.7" y1="312.7" x2="543.9" y2="354.6" stroke="#2A2A2A" stroke-width="1.30" stroke-dasharray="5 4"/>
+  <polyline points="545.2,345.7 543.9,354.6 552.3,351.2" fill="none" stroke="#2A2A2A" stroke-width="1.30" stroke-linejoin="miter"/>
+  <rect x="561.3" y="329.0" width="54.0" height="14.7" fill="#FFFFFF" stroke="none" stroke-width="0.00"/>
+  <text x="588.3" y="339.2" text-anchor="middle" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="11.2" font-weight="400" fill="#111111">«include»</text>
+  <ellipse cx="314.0" cy="540.0" rx="94.0" ry="27.0" fill="#FFFFFF" stroke="#222222" stroke-width="1.45"/>
+  <text x="314.0" y="535.8" text-anchor="middle" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="13.0" font-weight="400" fill="#111111">Отметить</text>
+  <text x="314.0" y="552.0" text-anchor="middle" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="13.0" font-weight="400" fill="#111111">проход</text>
+  <ellipse cx="314.0" cy="624.0" rx="114.0" ry="29.0" fill="#FFFFFF" stroke="#222222" stroke-width="1.45"/>
+  <text x="314.0" y="619.8" text-anchor="middle" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="13.0" font-weight="400" fill="#111111">Оформить возврат</text>
+  <text x="314.0" y="636.0" text-anchor="middle" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="13.0" font-weight="400" fill="#111111">до начала</text>
+  <ellipse cx="644.0" cy="558.0" rx="108.0" ry="28.0" fill="#FFFFFF" stroke="#222222" stroke-width="1.45"/>
+  <text x="644.0" y="553.8" text-anchor="middle" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="13.0" font-weight="400" fill="#111111">Найти билет</text>
+  <text x="644.0" y="570.0" text-anchor="middle" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="13.0" font-weight="400" fill="#111111">по номеру</text>
+  <ellipse cx="644.0" cy="638.0" rx="112.0" ry="28.0" fill="#FFFFFF" stroke="#222222" stroke-width="1.45"/>
+  <text x="644.0" y="633.8" text-anchor="middle" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="13.0" font-weight="400" fill="#111111">Просмотреть</text>
+  <text x="644.0" y="650.0" text-anchor="middle" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="13.0" font-weight="400" fill="#111111">загрузку залов</text>
+  <line x1="866.0" y1="530.0" x2="752.0" y2="558.0" stroke="#2A2A2A" stroke-width="1.40"/>
+  <line x1="866.0" y1="538.0" x2="756.0" y2="638.0" stroke="#2A2A2A" stroke-width="1.40"/>
+  <line x1="408.0" y1="544.0" x2="538.0" y2="552.0" stroke="#2A2A2A" stroke-width="1.30" stroke-dasharray="5 4"/>
+  <polyline points="529.9,556.0 538.0,552.0 530.5,547.0" fill="none" stroke="#2A2A2A" stroke-width="1.30" stroke-linejoin="miter"/>
+  <rect x="447.0" y="525.8" width="52.0" height="14.7" fill="#FFFFFF" stroke="none" stroke-width="0.00"/>
+  <text x="473.0" y="536.0" text-anchor="middle" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="11.2" font-weight="400" fill="#111111">«extend»</text>
+  <line x1="428.0" y1="616.0" x2="538.0" y2="566.0" stroke="#2A2A2A" stroke-width="1.30" stroke-dasharray="5 4"/>
+  <polyline points="532.8,573.3 538.0,566.0 529.0,565.1" fill="none" stroke="#2A2A2A" stroke-width="1.30" stroke-linejoin="miter"/>
+  <rect x="465.2" y="594.8" width="52.0" height="14.7" fill="#FFFFFF" stroke="none" stroke-width="0.00"/>
+  <text x="491.2" y="605.0" text-anchor="middle" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="11.2" font-weight="400" fill="#111111">«extend»</text>
+  <ellipse cx="480.0" cy="722.0" rx="108.0" ry="27.0" fill="#FFFFFF" stroke="#222222" stroke-width="1.45"/>
+  <text x="480.0" y="717.8" text-anchor="middle" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="13.0" font-weight="400" fill="#111111">Управлять</text>
+  <text x="480.0" y="734.0" text-anchor="middle" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="13.0" font-weight="400" fill="#111111">профилем</text>
+  <polyline points="98.0,398.0 180.0,480.0 180.0,722.0 372.0,722.0" fill="none" stroke="#2A2A2A" stroke-width="1.40" stroke-linejoin="miter"/>
+  <polyline points="866.0,546.0 780.0,676.0 780.0,714.0 586.0,714.0" fill="none" stroke="#2A2A2A" stroke-width="1.40" stroke-linejoin="miter"/>
+  <polyline points="866.0,826.0 780.0,760.0 780.0,730.0 586.0,730.0" fill="none" stroke="#2A2A2A" stroke-width="1.40" stroke-linejoin="miter"/>
+  <ellipse cx="526.0" cy="804.0" rx="166.0" ry="26.0" fill="#FFFFFF" stroke="#222222" stroke-width="1.45"/>
+  <text x="526.0" y="807.9" text-anchor="middle" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="13.0" font-weight="400" fill="#111111">Управлять жанрами и спектаклями</text>
+  <ellipse cx="526.0" cy="868.0" rx="156.0" ry="26.0" fill="#FFFFFF" stroke="#222222" stroke-width="1.45"/>
+  <text x="526.0" y="871.9" text-anchor="middle" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="13.0" font-weight="400" fill="#111111">Управлять залами и показами</text>
+  <ellipse cx="526.0" cy="932.0" rx="158.0" ry="26.0" fill="#FFFFFF" stroke="#222222" stroke-width="1.45"/>
+  <text x="526.0" y="935.9" text-anchor="middle" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="13.0" font-weight="400" fill="#111111">Назначать и снимать кассиров</text>
+  <line x1="866.0" y1="836.0" x2="692.0" y2="804.0" stroke="#2A2A2A" stroke-width="1.40"/>
+  <line x1="866.0" y1="846.0" x2="682.0" y2="868.0" stroke="#2A2A2A" stroke-width="1.40"/>
+  <line x1="866.0" y1="856.0" x2="684.0" y2="932.0" stroke="#2A2A2A" stroke-width="1.40"/>
+</svg>
