@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="ru.volgin.kassa.PurchaseTest" tests="5" skipped="0" failures="0" errors="0" timestamp="2026-12-29T22:02:33.249Z" hostname="windows" time="0.057">
+  <properties/>
+  <testcase name="emptyOrder" classname="ru.volgin.kassa.PurchaseTest" time="0.037"/>
+  <testcase name="invalidSeat" classname="ru.volgin.kassa.PurchaseTest" time="0.009"/>
+  <testcase name="invalidPrice" classname="ru.volgin.kassa.PurchaseTest" time="0.001"/>
+  <testcase name="firstAndLastSeat" classname="ru.volgin.kassa.PurchaseTest" time="0.0"/>
+  <testcase name="salesCloseAtStart" classname="ru.volgin.kassa.PurchaseTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
